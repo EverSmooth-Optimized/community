@@ -1,0 +1,134 @@
+
+title: "🤝 Project Collaboration"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Project Collaboration
+
+        Have a project you'd like to build with others?
+
+        Use this template to introduce your project, find collaborators, and coordinate shared work.
+
+        Be clear about project ownership, responsibilities, licensing, and expectations.
+
+  - type: input
+    id: project_name
+    attributes:
+      label: Project Name
+      description: Provide the name of your project.
+      placeholder: "Example: Minecraft Resource Pack Project"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: project_type
+    attributes:
+      label: Project Type
+      description: Select the type of project.
+      options:
+        - Modpack
+        - Minecraft Mod
+        - Resource Pack
+        - Data Pack
+        - Plugin
+        - Documentation
+        - Website or Tool
+        - Community Project
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: project_overview
+    attributes:
+      label: Project Overview
+      description: Explain what your project is and what you want to achieve.
+      placeholder: "Describe your project..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: collaboration_goals
+    attributes:
+      label: Collaboration Goals
+      description: Explain what you hope to accomplish by collaborating.
+      placeholder: "What would you like to achieve together?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: roles
+    attributes:
+      label: Roles & Responsibilities
+      description: Describe the roles or skills needed for this project.
+      placeholder: |
+        - Development:
+        - Design:
+        - Testing:
+        - Documentation:
+    validations:
+      required: true
+
+  - type: textarea
+    id: current_progress
+    attributes:
+      label: Current Progress
+      description: Describe the current project status.
+      placeholder: |
+        - Completed:
+        - In progress:
+        - Planned:
+    validations:
+      required: false
+
+  - type: input
+    id: project_repository
+    attributes:
+      label: Project Repository
+      description: Link the project repository, if available.
+      placeholder: "https://github.com/..."
+    validations:
+      required: false
+
+  - type: dropdown
+    id: licensing
+    attributes:
+      label: Project Licensing
+      description: What is the licensing status of your project?
+      options:
+        - Open Source
+        - All Rights Reserved
+        - Other License
+        - Not Decided
+        - Not Applicable
+    validations:
+      required: true
+
+  - type: textarea
+    id: participation
+    attributes:
+      label: How to Collaborate
+      description: Explain how interested members can get involved.
+      placeholder: "Describe how people can contact you or contribute..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional_information
+    attributes:
+      label: Additional Information
+      description: Include deadlines, requirements, references, or other useful details.
+      placeholder: "Optional additional information..."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have permission to share the project and its materials.
+          required: true
+        - label: I have clearly explained ownership, licensing, and collaboration expectations.
+          required: true

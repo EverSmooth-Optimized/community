@@ -1,0 +1,66 @@
+
+title: "💬 General Discussion"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## General Community Discussion
+
+        Welcome to the EverSmooth Optimized community!
+
+        Use this category for general conversations, questions, community topics, and discussions that do not fit another category.
+
+        Please remain respectful and follow the community rules.
+
+  - type: input
+    id: discussion_title
+    attributes:
+      label: Discussion Title
+      description: Give your discussion a clear and meaningful title.
+      placeholder: "What would you like to talk about?"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: discussion_topic
+    attributes:
+      label: Discussion Topic
+      description: Select the topic that best describes your discussion.
+      options:
+        - EverSmooth Community
+        - Minecraft
+        - Gaming
+        - Community Questions
+        - General Conversation
+        - Feedback
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: discussion_content
+    attributes:
+      label: Discussion
+      description: Share your thoughts, questions, or topic with the community.
+      placeholder: "Start your conversation here..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: Additional Context
+      description: Include any relevant links, examples, or extra information.
+      placeholder: "Optional additional context..."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have checked that my discussion does not better fit another category.
+          required: true
+        - label: I agree to follow the EverSmooth community rules and Code of Conduct.
+          required: true

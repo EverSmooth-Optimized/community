@@ -1,0 +1,102 @@
+
+title: "💡 Idea & Suggestion"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Share Your Ideas
+
+        Have an idea that could make EverSmooth Optimized better?
+
+        Use this template to suggest new features, improvements, changes, or other ideas.
+
+        Please search existing discussions before submitting to avoid duplicates.
+
+        Suggestions are welcome, but implementation is not guaranteed.
+
+  - type: input
+    id: suggestion_title
+    attributes:
+      label: Suggestion Title
+      description: Give your idea a clear and descriptive title.
+      placeholder: "Example: Add an optional lightweight HUD preset"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: suggestion_category
+    attributes:
+      label: Suggestion Category
+      description: Select the area your suggestion relates to.
+      options:
+        - Performance Optimization
+        - Modpack Features
+        - Mod Selection
+        - Configuration & Customization
+        - User Interface & Experience
+        - Resource Packs & Visuals
+        - Documentation & Wiki
+        - Community Features
+        - Development & Tooling
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Opportunity
+      description: Explain what could be improved or what inspired this idea.
+      placeholder: "What problem does this suggestion address?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed_solution
+    attributes:
+      label: Proposed Solution
+      description: Describe your idea and how you think it should work.
+      placeholder: "Explain your proposed improvement..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: benefits
+    attributes:
+      label: Expected Benefits
+      description: Explain how this idea could improve EverSmooth or its community.
+      placeholder: "What benefits would this bring?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives & References
+      description: Include alternative approaches, examples, or relevant links.
+      placeholder: "Optional alternatives or useful references..."
+    validations:
+      required: false
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Suggested Priority
+      description: How important do you think this suggestion is?
+      options:
+        - Low
+        - Medium
+        - High
+        - Not Sure
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have checked for similar suggestions.
+          required: true
+        - label: I understand that suggestions may be modified, postponed, or declined.
+          required: true

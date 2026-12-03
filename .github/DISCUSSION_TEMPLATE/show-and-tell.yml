@@ -1,0 +1,120 @@
+
+title: "✨ Show & Tell"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Show the Community What You've Created!
+
+        Built something interesting, developed a project, customized your Minecraft experience, or achieved something worth sharing?
+
+        This is the place to showcase your work!
+
+        Share your creations, explain your process, and give credit to other creators when appropriate.
+
+  - type: input
+    id: project_title
+    attributes:
+      label: Project or Creation Title
+      description: Give your showcase a clear name.
+      placeholder: "Example: My Custom EverSmooth Resource Pack"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: showcase_type
+    attributes:
+      label: Showcase Category
+      description: What are you showcasing?
+      options:
+        - Minecraft Build
+        - Mod or Plugin
+        - Resource Pack
+        - Modpack
+        - Data Pack
+        - Shader Configuration
+        - Technical Project
+        - Creative Experiment
+        - Community Project
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: project_description
+    attributes:
+      label: Project Description
+      description: Explain what you created and what makes it interesting.
+      placeholder: "Tell us about your project..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: media
+    attributes:
+      label: Images & Previews
+      description: Attach screenshots, videos, or other previews.
+      placeholder: "Drag and drop images here or add links..."
+    validations:
+      required: false
+
+  - type: input
+    id: project_link
+    attributes:
+      label: Project Link
+      description: Share a repository, download page, or other relevant link.
+      placeholder: "https://..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: tools_and_technologies
+    attributes:
+      label: Tools & Technologies
+      description: Mention the software, mods, tools, or technologies used.
+      placeholder: "Example: Fabric, Java, Blockbench, resource pack tools..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: development_process
+    attributes:
+      label: Development Process
+      description: Share how you created the project, challenges you faced, or lessons you learned.
+      placeholder: "Explain your process..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: credits
+    attributes:
+      label: Credits & Permissions
+      description: Credit collaborators and third-party creators whose work you used.
+      placeholder: |
+        - Creator:
+        - Collaborators:
+        - Third-party assets:
+        - Required credits:
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional_information
+    attributes:
+      label: Additional Information
+      description: Add anything else you'd like the community to know.
+      placeholder: "Optional additional information..."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have permission to share this project and its included materials.
+          required: true
+        - label: I have provided appropriate credits for third-party work.
+          required: true
+        - label: My showcase follows the community rules.
+          required: true

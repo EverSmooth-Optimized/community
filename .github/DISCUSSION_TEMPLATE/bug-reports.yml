@@ -1,0 +1,144 @@
+
+title: "🐛 Bug Report"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Report a Bug
+
+        Thank you for helping improve EverSmooth Optimized!
+
+        Before submitting, search existing discussions to avoid duplicate reports.
+
+        Please provide accurate information and remove any private information from logs before sharing them.
+
+  - type: input
+    id: bug_title
+    attributes:
+      label: Bug Title
+      description: Provide a short and descriptive title.
+      placeholder: "Example: Game crashes when opening a world"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: minecraft_version
+    attributes:
+      label: Minecraft Version
+      description: Which Minecraft version are you using?
+      options:
+        - "1.16.5"
+    validations:
+      required: true
+
+  - type: input
+    id: eversmooth_version
+    attributes:
+      label: EverSmooth Version
+      description: Specify the installed modpack version.
+      placeholder: "Example: 1.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: fabric_loader
+    attributes:
+      label: Fabric Loader Version
+      description: Specify your installed Fabric Loader version.
+      placeholder: "Example: 0.20.1"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: launcher
+    attributes:
+      label: Launcher
+      description: Which launcher are you using?
+      options:
+        - Modrinth App
+        - CurseForge App
+        - Prism Launcher
+        - MultiMC
+        - Minecraft Launcher
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: operating_system
+    attributes:
+      label: Operating System
+      description: Specify your operating system and version.
+      placeholder: "Example: Windows 11"
+    validations:
+      required: true
+
+  - type: textarea
+    id: bug_description
+    attributes:
+      label: Bug Description
+      description: Clearly explain what happened.
+      placeholder: "Describe the issue..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction_steps
+    attributes:
+      label: Steps to Reproduce
+      description: Explain how the issue can be reproduced.
+      placeholder: |
+        1. Launch EverSmooth.
+        2. Open a world.
+        3. Perform the action that causes the issue.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_behavior
+    attributes:
+      label: Expected Behavior
+      description: Explain what you expected to happen.
+      placeholder: "What should have happened?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual_behavior
+    attributes:
+      label: Actual Behavior
+      description: Explain what happened instead.
+      placeholder: "What happened instead?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or Crash Reports
+      description: |
+        Provide a link to relevant logs or crash reports.
+        Use a trusted paste service or attach files where supported.
+        Remove usernames, access tokens, and other private information.
+      placeholder: "Paste a link to your logs..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional_information
+    attributes:
+      label: Additional Information
+      description: Include screenshots, relevant mods, or other useful details.
+      placeholder: "Optional additional information..."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have searched for existing reports of this issue.
+          required: true
+        - label: I have provided accurate information and removed private information from shared logs.
+          required: true

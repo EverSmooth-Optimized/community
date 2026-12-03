@@ -1,0 +1,120 @@
+
+title: "❓ Help & Questions"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Need Help?
+
+        Having trouble with EverSmooth Optimized or Minecraft?
+
+        Use this template to explain your question or problem so community members can better understand and assist you.
+
+        Before posting, check the [EverSmooth Wiki](https://wiki.eversmooth.com) and search existing discussions.
+
+        **Important:** Never share passwords, access tokens, or other private information.
+
+  - type: dropdown
+    id: question_category
+    attributes:
+      label: Question Category
+      description: Select the area related to your question.
+      options:
+        - Installation & Setup
+        - Updating EverSmooth
+        - Configuration
+        - Performance
+        - Mods & Compatibility
+        - Resource Packs
+        - Shaders
+        - Minecraft Gameplay
+        - Launcher Issues
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: question_title
+    attributes:
+      label: Question Title
+      description: Summarize your question in a few words.
+      placeholder: "Example: How can I update EverSmooth safely?"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: minecraft_version
+    attributes:
+      label: Minecraft Version
+      description: Which Minecraft version are you using?
+      options:
+        - "26.2"
+        - Other
+        - Not Applicable
+    validations:
+      required: true
+
+  - type: input
+    id: eversmooth_version
+    attributes:
+      label: EverSmooth Version
+      description: Specify your installed version, if applicable.
+      placeholder: "Example: 1.0.0"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: launcher
+    attributes:
+      label: Launcher
+      description: Which launcher are you using?
+      options:
+        - Modrinth App
+        - CurseForge App
+        - Prism Launcher
+        - MultiMC
+        - Minecraft Launcher
+        - Other
+        - Not Applicable
+    validations:
+      required: true
+
+  - type: textarea
+    id: question_details
+    attributes:
+      label: Your Question
+      description: Explain what you need help with.
+      placeholder: "Write your question here..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: what_tried
+    attributes:
+      label: What Have You Tried?
+      description: Mention any troubleshooting steps or solutions you have already attempted.
+      placeholder: |
+        - Checked the wiki:
+        - Tried:
+        - Result:
+    validations:
+      required: false
+
+  - type: textarea
+    id: supporting_information
+    attributes:
+      label: Supporting Information
+      description: Add relevant logs, screenshots, links, or additional context. Remove private information before sharing.
+      placeholder: "Add useful details here..."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have searched the wiki and existing discussions for an answer.
+          required: true
+        - label: I have removed private or sensitive information from anything I share.
+          required: true

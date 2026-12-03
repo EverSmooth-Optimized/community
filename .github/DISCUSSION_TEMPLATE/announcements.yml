@@ -1,0 +1,59 @@
+
+title: "📢 Announcement"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## EverSmooth Optimized Announcement
+
+        Use this template for official project announcements, important updates, release information, and community notices.
+
+        **Note:** This category should generally be restricted to maintainers.
+
+  - type: input
+    id: announcement_title
+    attributes:
+      label: Announcement Title
+      description: Provide a short, clear title for this announcement.
+      placeholder: "Example: EverSmooth 1.0.0 Released!"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: announcement_type
+    attributes:
+      label: Announcement Type
+      description: Select the type of announcement.
+      options:
+        - Project Update
+        - New Release
+        - Development Update
+        - Community News
+        - Important Notice
+        - Maintenance Notice
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: announcement_content
+    attributes:
+      label: Announcement Details
+      description: Explain the announcement and include all relevant information.
+      placeholder: "Write the announcement here..."
+    validations:
+      required: true
+
+  - type: input
+    id: related_links
+    attributes:
+      label: Related Links
+      description: Add relevant links, such as release pages, documentation, or discussions.
+      placeholder: "https://..."
+
+  - type: textarea
+    id: additional_information
+    attributes:
+      label: Additional Information
+      description: Include any additional notes or instructions.
+      placeholder: "Optional additional information..."

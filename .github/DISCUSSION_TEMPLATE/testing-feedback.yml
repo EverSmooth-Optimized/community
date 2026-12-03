@@ -1,0 +1,175 @@
+
+title: "🧪 Testing & Feedback"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## EverSmooth Testing & Feedback
+
+        Testing EverSmooth or trying out a new feature?
+
+        Share your experience, report your observations, and help improve the project.
+
+        Please provide accurate details and include relevant logs or screenshots when possible.
+
+  - type: dropdown
+    id: feedback_type
+    attributes:
+      label: Feedback Type
+      description: What kind of feedback are you submitting?
+      options:
+        - General Testing Feedback
+        - Performance Observations
+        - Compatibility Testing
+        - Feature Testing
+        - User Experience
+        - Stability & Reliability
+        - Regression Report
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: eversmooth_version
+    attributes:
+      label: EverSmooth Version
+      description: Specify the version you tested.
+      placeholder: "Example: 1.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: minecraft_version
+    attributes:
+      label: Minecraft Version
+      description: Which Minecraft version did you test?
+      placeholder: "Example: 26.2"
+    validations:
+      required: true
+
+  - type: input
+    id: fabric_loader
+    attributes:
+      label: Fabric Loader Version
+      description: Specify your Fabric Loader version.
+      placeholder: "Example: 0.20.1"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: launcher
+    attributes:
+      label: Minecraft Launcher
+      options:
+        - Modrinth App
+        - CurseForge App
+        - Prism Launcher
+        - MultiMC
+        - Minecraft Launcher
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: operating_system
+    attributes:
+      label: Operating System
+      options:
+        - Windows
+        - Linux
+        - macOS
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: system_specs
+    attributes:
+      label: System Specifications
+      description: Provide relevant hardware details, if comfortable sharing them.
+      placeholder: |
+        - CPU:
+        - GPU:
+        - RAM:
+        - Java Version:
+    validations:
+      required: false
+
+  - type: textarea
+    id: testing_environment
+    attributes:
+      label: Testing Environment
+      description: Explain how you tested EverSmooth and describe your setup.
+      placeholder: "Describe your testing environment..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: observations
+    attributes:
+      label: Testing Observations
+      description: Share what worked well, what did not, and anything unexpected.
+      placeholder: "Describe your observations..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: performance
+    attributes:
+      label: Performance Observations
+      description: Include performance measurements if relevant. Avoid presenting estimates as measured results.
+      placeholder: |
+        - Average FPS:
+        - Render Distance:
+        - Simulation Distance:
+        - Other observations:
+    validations:
+      required: false
+
+  - type: textarea
+    id: issues
+    attributes:
+      label: Issues & Unexpected Behaviour
+      description: Describe any crashes, visual problems, compatibility issues, or unexpected behaviour.
+      placeholder: "Describe any issues you encountered..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: suggestions
+    attributes:
+      label: Suggestions for Improvement
+      description: What could be improved based on your testing experience?
+      placeholder: "Share your suggestions..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Logs & Supporting Materials
+      description: Attach relevant logs, screenshots, or other supporting information. Remove private information before sharing.
+      placeholder: "Add relevant attachments or links..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional_information
+    attributes:
+      label: Additional Information
+      description: Include anything else that may help the maintainers understand your feedback.
+      placeholder: "Optional additional information..."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have provided accurate information about my testing environment.
+          required: true
+        - label: I have removed private or sensitive information from shared logs and attachments.
+          required: true
+        - label: I understand that testing feedback may be reviewed and discussed by project maintainers.
+          required: true
